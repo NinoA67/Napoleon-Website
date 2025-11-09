@@ -1,0 +1,90 @@
+@import url(https://fonts.googleapis.com/css?family=Helvetica);
+
+h1 {
+    color: rgb(124, 124, 124);
+    font-size: 67px;
+    background-color: rgb(245, 245, 245);
+    text-align: center;
+    
+}
+
+h2 { 
+   color: rgb(124, 124, 124);
+    font-size: 30px;
+    background-color: rgb(245, 245, 245);
+      text-align: left;
+       width: 600px;
+}
+
+h3 { 
+   color: rgb(124, 124, 124);
+    font-size: 30px;
+    background-color: rgb(245, 245, 245);
+      text-align: top;
+       width: 600px;
+       margin-right: 100px;
+       margin-bottom: 1;
+
+       
+}
+  
+  
+  
+  p {
+    width: 600px;
+    text-align: left;
+    font-size: 25px;
+    background-color: rgb(245, 245, 245);
+    color: rgb(143, 143, 143);
+    display:inline-block;
+    
+
+      
+  }
+
+
+  h4 {
+    width: 600px;
+    text-align: center;
+    font-size: 25px;
+    background-color: rgb(245, 245, 245);
+    color: rgb(143, 143, 143);
+    display:inline-block;
+    
+
+      
+  }
+
+
+  img {
+    width: 450px;
+  height: 700px;
+  display: inline-block;
+  margin-bottom: 50px;
+  margin-left: 100px;
+
+ 
+  }
+
+  .container {
+  width: 90%; 
+  max-width: 1400px; 
+  margin: 0 auto;
+  display:grid;
+  grid-column: 1fr 1fr;
+  grid-row: auto;
+  grid-template-areas: "paragraph-one image";
+}
+
+.paragraph-one {
+  grid-area: paragraph-one;
+}
+
+
+.image {
+  grid-area: image;
+  
+}
+  
+
+
